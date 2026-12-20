@@ -1,0 +1,85 @@
+[
+  {
+    "id": "bmw-m4",
+    "brand": "BMW",
+    "model": "M4 Competition",
+    "asset": "/assets/cars/bmw-m4.glb",
+    "paint_materials": [
+      "Meshesbody151Mtl"
+    ],
+    "glass_materials": [
+      "Mesheswindows1Mtl"
+    ],
+    "author": "𝙎𝙍𝙏 𝙋𝙚𝙧𝙛𝙤𝙢𝙖𝙣𝙘𝙚™ (https://sketchfab.com/TheRealSRT)",
+    "source": "https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "bmw-m8",
+    "brand": "BMW",
+    "model": "M8 Coupe",
+    "asset": "/assets/cars/bmw-m8.glb",
+    "paint_materials": [
+      "bBMW_M8RewardRecycled_2020Paint_Material1"
+    ],
+    "glass_materials": [
+      "bBMW_M8RewardRecycled_2020Window_Material1"
+    ],
+    "author": "Outlaw Games™ (https://sketchfab.com/WarEntertainment)",
+    "source": "https://sketchfab.com/3d-models/2020-bmw-m8-coupe-f69bc7c528804552b2ff032d7c1e9fb4",
+    "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+    "id": "bmw-x6m",
+    "brand": "BMW",
+    "model": "X6M Competition",
+    "asset": "/assets/cars/bmw-x6m.glb",
+    "paint_materials": [
+      "body"
+    ],
+    "glass_materials": [
+      "glass"
+    ],
+    "author": "vecarz (https://sketchfab.com/heynic)",
+    "source": "https://sketchfab.com/3d-models/bmw-x6m-competition-assetto-wwwvecarzcom-3979a908081948e0971f5a5380b60a0f",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/",
+    "exclude_nodes": [
+      "Object_42"
+    ]
+  },
+  {
+    "id": "dodge-challenger",
+    "brand": "Dodge",
+    "model": "Challenger R/T",
+    "asset": "/assets/cars/dodge-challenger.glb",
+    "paint_materials": [
+      "dDodge_ChallengerRTShakerF7_2015Paint_Material1"
+    ],
+    "glass_materials": [
+      "dDodge_ChallengerRTShakerF7_2015Window_Material1"
+    ],
+    "author": "vecarz (https://sketchfab.com/heynic)",
+    "source": "https://sketchfab.com/3d-models/dodge-challenger-rt-wwwvecarzcom-73b11a33ba8c4a64a7c06ebb0fe7a93a",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "license_url": "http://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "id": "toyota-supra",
+    "brand": "Toyota",
+    "model": "Supra MK4 A80",
+    "asset": "/assets/cars/toyota-supra.glb",
+    "paint_materials": [
+      "Paint"
+    ],
+    "glass_materials": [
+      "GlassMtl"
+    ],
+    "author": "temich (https://sketchfab.com/temich_)",
+    "source": "https://sketchfab.com/3d-models/toyota-supra-mk4-a80-61d402d6de904374bfe5a98907c85b1d",
+    "license": "CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/"
+  }
+]
